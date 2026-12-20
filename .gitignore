@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Tool outputs & local captures
+output/
+hva_layout/
+*.log
+*.jsonl
+*.bin
+*.bak
+*.CT
+*.lnk
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

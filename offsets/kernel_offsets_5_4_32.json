@@ -1,0 +1,29 @@
+{
+  "kernel_release": "5.4.32-perf-gda349bfae95e",
+  "init_task_from_uts_delta": 640,
+  "task_struct": {
+    "tasks": 1064,
+    "pid": 1320,
+    "comm": 1776,
+    "mm": 1144
+  },
+  "mm_struct": {
+    "mmap": 0,
+    "pgd": 80,
+    "arg_start": 312,
+    "arg_end": 320
+  },
+  "vm_area_struct": {
+    "vm_start": 0,
+    "vm_end": 8,
+    "vm_next": 16,
+    "vm_flags": 80,
+    "vm_file": 160
+  },
+  "file_dentry": {
+    "file_dentry": 24,
+    "d_parent": 24,
+    "d_name_len": 36,
+    "d_name_ptr": 40
+  }
+}
